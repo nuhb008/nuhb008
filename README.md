@@ -9,8 +9,6 @@
 <p align="left">
 
 - 🔭 I’m currently working on full-stack applications, mobile apps, and machine learning projects.<br>
-
-- 📚 I'm currently learning React Native, AR development with ViroReact, and advanced Firebase features.<br>
   
 - 🧠 I'm also exploring AI/ML, specifically weakly supervised learning and facial emotion-based recommendation systems.<br>
   
