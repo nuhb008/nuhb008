@@ -1,12 +1,18 @@
 
+<div align="center">
+  <img height="150" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" />
+</div>
 
-\<div align="center">
-&#x20; \<img height="150" src="[https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif](https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif)" />
-\</div>
+<h1 align="center">Hi 👋, I'm Nuh Islam</h1>
 
-\<h1 align="center">Hi 👋, I'm Nuh Islam\</h1> \<h3 align="center">AI/ML Researcher | Computer Vision, Health Informatics, Medical AI, and Biomedical Informatics | Deep Learning\</h3>
+<h3 align="center">
+  AI/ML Researcher | Computer Vision | Health Informatics | Medical AI | Biomedical Informatics | Deep Learning
+</h3>
 
-\<p align="left">   \<img src="[https://komarev.com/ghpvc/?username=nuhb008&label=Profile%20views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=nuhb008\&label=Profile%20views\&color=0e75b6\&style=flat)" alt="nuhb008" /> \</p>
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=nuhb008&label=Profile%20views&color=0e75b6&style=flat" alt="nuhb008" />
+</p>
+
 
 ### 🔬 About Me
 
